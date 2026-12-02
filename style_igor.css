@@ -1,0 +1,48 @@
+/* Retirar todas ás margns de todos os elementos em 
+html */
+* {
+    /* Remover todas ás margens externas */
+    margin: 0;
+    /* Remover todas ás margens internas */
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+header {
+    background-color: orange;
+    /* Definindo a altura do header em 70% da tela que abre a página, neste caso, á tela do navegador
+    desktop. vh ( view port | h height ) */
+    height: 70vh;
+    text-align: center
+}
+
+h1 {
+    /* display ( exibição ) e none( nada )*/
+    display: none;
+}
+
+header img {
+    width: 650px;
+    height: 650px;
+}
+
+nav ul {
+    list-style: none;
+    /* Deixar o conteúdo flexivel */
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+main {
+    background-color: silver;
+}
+
+footer {
+    background-color: gray;
+}

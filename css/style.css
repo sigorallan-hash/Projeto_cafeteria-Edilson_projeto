@@ -1,0 +1,345 @@
+/* Carregar as fontes do projeto */
+@font-face {
+    font-family: "Michroma";
+    src: url("../fonts/michroma.ttf");
+    font-weight: normal;
+    /*Se vai ficar negrito ou não*/
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Birthstone";
+    src: url("../fonts/birthstone.ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Rocksdeath";
+    src: url("../fonts/rocksdeath.ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Frederickathegreat";
+    src: url("../fonts/frederickathegreat.ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Retirar todas margens de todos os elementos
+html */
+* {
+    margin: 0;
+    /*Remover todas as margens externas*/
+    padding: 0;
+    /*Remover todas as margens internas*/
+    box-sizing: border-box;
+}
+
+header {
+    /* background-color: rgb(130, 189, 240); */
+
+    /*Definindo a altura do header em 70 porcento da 
+    tela que abre a página. Neste caso a tela do navegador
+    desktop. vh(viewport | h height) */
+    height: 80vh;
+    text-align: center;
+}
+
+header video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: auto;
+    /* Vamos movimentar o video para trás dos objetos(links e imagens )
+    utilizaremos o comando z-index, que faz o empilhamento dos objetos html
+    */
+    z-index: -100;
+
+}
+
+
+
+h1 {
+    /*display(exibição) none(nenhum | nada)*/
+    display: none;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+}
+
+nav ul {
+    list-style: none;
+    /* Deixar o conteúdo flexível */
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+nav ul li a {
+    font-size: 15pt;
+    /*Pt(pontos, unidade de medidas igual ao Word)*/
+    font-family: "Michroma";
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    transition: ease 1s;
+    /*efeito de transição em um 1 segundo*/
+}
+
+/* Vamos aplicar um efeito de passagem de ponteiro de mouse sobre(hover)
+o link. */
+nav ul li a:hover {
+    color: rgb(14, 124, 219)
+}
+
+#slogan {
+    margin-top: 300px;
+}
+
+#slogan p {
+    font-family: "Birthstone";
+    font-size: 40pt;
+    text-align: left;
+    padding-left: 600px;
+}
+
+#slogan h2 {
+    font-family: "Rocksdeath";
+    font-size: 60pt;
+    text-transform: uppercase;
+    /*Colocar em letras maiúsculas*/
+    text-align: left;
+    padding-left: 600px;
+    letter-spacing: 10px;
+    color: rgba(29, 14, 14, 0.9);
+}
+
+main {
+    background-color: rgb(255, 255, 255);
+}
+
+main h3 {
+    font-family: "Birthstone";
+    font-size: 50pt;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+
+#cardapio-home {
+    display: flex;
+    justify-content: center;
+}
+
+#cardapio-home div {
+    width: 350px;
+    height: 400px;
+    margin: 30px;
+    text-align: center;
+    font-family: "Birthstone";
+    font-size: 30pt;
+    font-weight: bold;
+    color: rgb(54, 8, 8);
+    opacity: 0.8;
+    transition: ease 1s;
+
+}
+
+#cardapio-home div:hover {
+    opacity: 1;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+
+
+#cardapio-home div img {
+    width: 100%;
+    height: 300px;
+}
+
+footer {
+    background-color: rgb(153, 179, 119);
+}
+
+#rodape {
+    display: flex;
+    justify-content: center;
+}
+
+#rodape div {
+    width: 400px;
+    margin: 30px;
+}
+
+#rodape div img {
+    width: 24px;
+    height: 24px;
+}
+
+#mapa iframe {
+    width: 100%;
+    height: 400px;
+}
+
+#rodape h3 {
+    font-family: "Michroma";
+    font-size: 15pt;
+    margin: 10px
+}
+
+#rodape {
+    font-family: "arial";
+    font-size: 12pt;
+    line-height: 30px;
+}
+
+/* --------------------   Formatação para a página sobre ---------------------- */
+#sobre {
+    background-image: url("../img/fundo-cafeteria-3.jpg");
+    background-size: 100%;
+    /*Largura da imagem de fundo*/
+    background-repeat: no-repeat;
+    /*Não repetir a imagem de fundo*/
+    background-position: 0px -2200px;
+    height: 20vh;
+    /*Altura do header*/
+}
+
+#historia {
+    background-color: white;
+    display: flex;
+    /*Coloca as div's internas uma ao lado da outra*/
+    padding-top: 50px;
+    padding-bottom: 50px;
+    justify-content: center;
+}
+
+#historia div {
+    width: 400px;
+    margin: 10px;
+}
+
+#historia div img {
+    width: 100%;
+}
+
+#historia div h4 {
+    font-family: "Birthstone";
+    font-size: 25pt;
+}
+
+#historia div h2 {
+    font-family: "Frederickathegreat";
+    font-size: 35pt;
+    margin-bottom: 20px;
+}
+
+#historia div h6 {
+    font-family: "Times New Roman";
+    line-height: 20px;
+    font-size: 12pt;
+
+}
+
+body {
+    background-image: url("../img/cafeteria4.jpg");
+    background-attachment: fixed;
+    /*fixar(travar) a imagem ao fundo*/
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+#nossa {
+    width: 400px;
+    padding: 50px;
+    border: 6px solid white;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    text-align: center;
+    color: white;
+}
+
+#nossa h2 {
+    font-family: "Frederickathegreat";
+    font-size: 25pt;
+
+}
+
+#nossa h6 {
+    font-family: "Times New Roman";
+    font-size: 12pt;
+    line-height: 25px;
+}
+
+#mvv {
+    display: flex;
+    justify-content: center;
+}
+
+#mvv div {
+    width: 300px;
+    height: 340px;
+    background-color: rgb(155, 134, 89);
+    padding: 30px;
+    margin: 50px;
+    /*aplicar efeito de sombra na div. O comando é 
+    box-shadow e os valores são:
+    1 - posição x da sombra;
+    2 - posição y da sombra;
+    3 - efeito de esfumaçado da sombra
+    4 - cor da sombra*/
+    box-shadow: 0px 0px 10px yellow;
+    font-family: "Times New Roman";
+    line-height: 25px;
+}
+
+#mvv h4 {
+    font-family: "Birthstone";
+    font-size: 20pt;
+    font-weight: bold;
+}
+
+#mvv div:nth-child(even) {
+    background-color: rgb(236, 222, 157);
+}
+
+#rodape-main {
+    background-color: white;
+    height: 200px;
+    position: absolute;
+    width: 100%;
+    top: 1850px;
+    left: 0;
+    z-index: -10;
+}
+
+/* -------------------------------------------Formatação para a pagina cardapio */
+
+#cardapio {
+    height: 20vh;
+    background-image: url("../img/fundo2.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: 0 -100px;
+}
+
+#cardapio div {}
+
+#cardapio div img {}
